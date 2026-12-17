@@ -2,6 +2,9 @@
 """Last Christmas cookie: a heroic rescue, directly into my mouth."""
 # Expiry at midnight turns greed into emergency services, family-safe.
 # Short timing: rescue and mouth land in the very same breath.
+# Midnight expiry turns a Christmas cookie into a ticking dessert.
+# Heroic is doing heavy lifting; the mouth gives the game away.
+# Family-friendly greed is the whole charm of this tiny heist.
 import os
 from pathlib import Path
 TEXT = (
